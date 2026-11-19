@@ -10,14 +10,14 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | | |
 |---|---|
-| Servers online | **537** |
+| Servers online | **540** |
 | Servers offline | **32** |
 | Servers with status messages | **0** |
-| Total servers | 569 (13 bridge, 556 wireguard) |
+| Total servers | 572 (13 bridge, 559 wireguard) |
 | Countries / cities / providers | 50 / 91 / 14 |
-| Ownership | 124 owned, 445 rented |
+| Ownership | 124 owned, 448 rented |
 | DAITA | 128 servers |
-| RAM-only | 569 servers |
+| RAM-only | 572 servers |
 
 <details><summary>Servers by country</summary>
 
@@ -47,7 +47,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇮🇩 Indonesia | 2 | 2 | 0 | 1 |
 | 🇮🇪 Ireland | 3 | 3 | 0 | 1 |
 | 🇮🇱 Israel | 3 | 3 | 0 | 1 |
-| 🇮🇹 Italy | 5 | 5 | 0 | 2 |
+| 🇮🇹 Italy | 8 | 8 | 0 | 2 |
 | 🇯🇵 Japan | 9 | 8 | 1 | 2 |
 | 🇲🇾 Malaysia | 2 | 2 | 0 | 1 |
 | 🇲🇽 Mexico | 4 | 4 | 0 | 1 |
@@ -82,7 +82,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 |---|---:|
 | Tzulo | 127 |
 | DataPacket | 125 |
-| M247 | 100 |
+| M247 | 103 |
 | 31173 | 73 |
 | HostRoyale | 44 |
 | xtom | 39 |
@@ -101,6 +101,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | Detected (UTC) | Changes |
 |---|---|
+| [2026-11-19 11:48 UTC](changes/2026-11.md#2026-11-19-1148-utc) | 3 added |
 | [2026-11-18 11:50 UTC](changes/2026-11.md#2026-11-18-1150-utc) | 3 added, 2 removed, 1 went offline |
 | [2026-11-17 11:59 UTC](changes/2026-11.md#2026-11-17-1159-utc) | 2 removed |
 | [2026-11-16 11:33 UTC](changes/2026-11.md#2026-11-16-1133-utc) | 8 message changes |
@@ -110,7 +111,6 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | [2026-11-09 11:42 UTC](changes/2026-11.md#2026-11-09-1142-utc) | 4 added |
 | [2026-11-07 10:21 UTC](changes/2026-11.md#2026-11-07-1021-utc) | 3 added |
 | [2026-11-06 11:00 UTC](changes/2026-11.md#2026-11-06-1100-utc) | 3 removed |
-| [2026-11-04 11:02 UTC](changes/2026-11.md#2026-11-04-1102-utc) | 5 went online |
 
 Full history: [2026-11](changes/2026-11.md), [2026-10](changes/2026-10.md)
 
