@@ -10,8 +10,8 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | | |
 |---|---|
-| Servers online | **540** |
-| Servers offline | **32** |
+| Servers online | **539** |
+| Servers offline | **33** |
 | Servers with status messages | **0** |
 | Total servers | 572 (13 bridge, 559 wireguard) |
 | Countries / cities / providers | 50 / 91 / 14 |
@@ -71,7 +71,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇹🇭 Thailand | 2 | 2 | 0 | 1 |
 | 🇹🇷 Turkey | 2 | 2 | 0 | 1 |
 | 🇬🇧 UK | 23 | 20 | 3 | 3 |
-| 🇺🇸 USA | 219 | 212 | 7 | 21 |
+| 🇺🇸 USA | 219 | 211 | 8 | 21 |
 | 🇺🇦 Ukraine | 2 | 2 | 0 | 1 |
 
 </details>
@@ -101,6 +101,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | Detected (UTC) | Changes |
 |---|---|
+| [2026-11-21 11:15 UTC](changes/2026-11.md#2026-11-21-1115-utc) | 1 went offline |
 | [2026-11-19 11:48 UTC](changes/2026-11.md#2026-11-19-1148-utc) | 3 added |
 | [2026-11-18 11:50 UTC](changes/2026-11.md#2026-11-18-1150-utc) | 3 added, 2 removed, 1 went offline |
 | [2026-11-17 11:59 UTC](changes/2026-11.md#2026-11-17-1159-utc) | 2 removed |
@@ -110,7 +111,6 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | [2026-11-10 11:19 UTC](changes/2026-11.md#2026-11-10-1119-utc) | 2 went offline, 1 went online, 7 attribute changes |
 | [2026-11-09 11:42 UTC](changes/2026-11.md#2026-11-09-1142-utc) | 4 added |
 | [2026-11-07 10:21 UTC](changes/2026-11.md#2026-11-07-1021-utc) | 3 added |
-| [2026-11-06 11:00 UTC](changes/2026-11.md#2026-11-06-1100-utc) | 3 removed |
 
 Full history: [2026-11](changes/2026-11.md), [2026-10](changes/2026-10.md)
 
