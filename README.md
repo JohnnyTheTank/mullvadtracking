@@ -10,14 +10,14 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | | |
 |---|---|
-| Servers online | **498** |
-| Servers offline | **74** |
+| Servers online | **501** |
+| Servers offline | **68** |
 | Servers with status messages | **0** |
-| Total servers | 572 (13 bridge, 559 wireguard) |
+| Total servers | 569 (13 bridge, 556 wireguard) |
 | Countries / cities / providers | 50 / 91 / 14 |
-| Ownership | 124 owned, 448 rented |
-| DAITA | 128 servers |
-| RAM-only | 572 servers |
+| Ownership | 123 owned, 446 rented |
+| DAITA | 131 servers |
+| RAM-only | 569 servers |
 
 <details><summary>Servers by country</summary>
 
@@ -25,7 +25,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 |---|---:|---:|---:|---:|
 | 🇦🇱 Albania | 4 | 4 | 0 | 1 |
 | 🇦🇷 Argentina | 2 | 2 | 0 | 1 |
-| 🇦🇺 Australia | 26 | 19 | 7 | 5 |
+| 🇦🇺 Australia | 24 | 19 | 5 | 5 |
 | 🇦🇹 Austria | 5 | 5 | 0 | 1 |
 | 🇧🇪 Belgium | 3 | 3 | 0 | 1 |
 | 🇧🇷 Brazil | 8 | 4 | 4 | 2 |
@@ -48,10 +48,10 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇮🇪 Ireland | 3 | 3 | 0 | 1 |
 | 🇮🇱 Israel | 3 | 3 | 0 | 1 |
 | 🇮🇹 Italy | 8 | 8 | 0 | 2 |
-| 🇯🇵 Japan | 9 | 8 | 1 | 2 |
+| 🇯🇵 Japan | 11 | 10 | 1 | 2 |
 | 🇲🇾 Malaysia | 2 | 2 | 0 | 1 |
 | 🇲🇽 Mexico | 4 | 4 | 0 | 1 |
-| 🇳🇱 Netherlands | 17 | 11 | 6 | 1 |
+| 🇳🇱 Netherlands | 14 | 11 | 3 | 1 |
 | 🇳🇿 New Zealand | 3 | 3 | 0 | 1 |
 | 🇳🇬 Nigeria | 2 | 2 | 0 | 1 |
 | 🇳🇴 Norway | 10 | 10 | 0 | 2 |
@@ -66,11 +66,11 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇸🇮 Slovenia | 2 | 0 | 2 | 1 |
 | 🇿🇦 South Africa | 2 | 2 | 0 | 1 |
 | 🇪🇸 Spain | 12 | 8 | 4 | 3 |
-| 🇸🇪 Sweden | 38 | 33 | 5 | 3 |
+| 🇸🇪 Sweden | 38 | 32 | 6 | 3 |
 | 🇨🇭 Switzerland | 15 | 15 | 0 | 1 |
 | 🇹🇭 Thailand | 2 | 2 | 0 | 1 |
 | 🇹🇷 Turkey | 2 | 2 | 0 | 1 |
-| 🇬🇧 UK | 23 | 18 | 5 | 3 |
+| 🇬🇧 UK | 23 | 20 | 3 | 3 |
 | 🇺🇸 USA | 219 | 194 | 25 | 21 |
 | 🇺🇦 Ukraine | 2 | 2 | 0 | 1 |
 
@@ -83,10 +83,10 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | Tzulo | 127 |
 | DataPacket | 125 |
 | M247 | 103 |
-| 31173 | 73 |
+| 31173 | 70 |
 | HostRoyale | 44 |
-| xtom | 39 |
-| hostuniversal | 22 |
+| xtom | 41 |
+| hostuniversal | 20 |
 | Blix | 12 |
 | Zenlayer | 12 |
 | iRegister | 4 |
@@ -101,6 +101,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | Detected (UTC) | Changes |
 |---|---|
+| [2026-12-03 02:31 UTC](changes/2026-12.md#2026-12-03-0231-utc) | 2 added, 5 removed, 1 went offline, 2 went online, 3 attribute changes |
 | [2026-11-30 13:52 UTC](changes/2026-11.md#2026-11-30-1352-utc) | 4 went offline |
 | [2026-11-29 12:04 UTC](changes/2026-11.md#2026-11-29-1204-utc) | 37 went offline |
 | [2026-11-21 11:15 UTC](changes/2026-11.md#2026-11-21-1115-utc) | 1 went offline |
@@ -110,8 +111,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | [2026-11-16 11:33 UTC](changes/2026-11.md#2026-11-16-1133-utc) | 8 message changes |
 | [2026-11-13 11:07 UTC](changes/2026-11.md#2026-11-13-1107-utc) | 2 went offline |
 | [2026-11-12 11:24 UTC](changes/2026-11.md#2026-11-12-1124-utc) | 2 went offline |
-| [2026-11-10 11:19 UTC](changes/2026-11.md#2026-11-10-1119-utc) | 2 went offline, 1 went online, 7 attribute changes |
 
-Full history: [2026-11](changes/2026-11.md), [2026-10](changes/2026-10.md)
+Full history: [2026-12](changes/2026-12.md), [2026-11](changes/2026-11.md), [2026-10](changes/2026-10.md)
 
 <!-- STATUS:END -->
