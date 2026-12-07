@@ -10,14 +10,14 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | | |
 |---|---|
-| Servers online | **501** |
-| Servers offline | **68** |
+| Servers online | **511** |
+| Servers offline | **63** |
 | Servers with status messages | **0** |
-| Total servers | 569 (13 bridge, 556 wireguard) |
-| Countries / cities / providers | 50 / 92 / 15 |
-| Ownership | 126 owned, 443 rented |
-| DAITA | 134 servers |
-| RAM-only | 569 servers |
+| Total servers | 574 (13 bridge, 561 wireguard) |
+| Countries / cities / providers | 50 / 93 / 15 |
+| Ownership | 129 owned, 445 rented |
+| DAITA | 137 servers |
+| RAM-only | 574 servers |
 
 <details><summary>Servers by country</summary>
 
@@ -38,8 +38,8 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇨🇿 Czech Republic | 5 | 5 | 0 | 1 |
 | 🇩🇰 Denmark | 7 | 5 | 2 | 1 |
 | 🇪🇪 Estonia | 3 | 3 | 0 | 1 |
-| 🇫🇮 Finland | 11 | 8 | 3 | 1 |
-| 🇫🇷 France | 13 | 11 | 2 | 3 |
+| 🇫🇮 Finland | 11 | 11 | 0 | 1 |
+| 🇫🇷 France | 13 | 13 | 0 | 3 |
 | 🇩🇪 Germany | 25 | 23 | 2 | 3 |
 | 🇬🇷 Greece | 2 | 2 | 0 | 1 |
 | 🇭🇰 Hong Kong | 6 | 5 | 1 | 1 |
@@ -71,7 +71,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇹🇭 Thailand | 2 | 2 | 0 | 1 |
 | 🇹🇷 Turkey | 2 | 2 | 0 | 1 |
 | 🇬🇧 UK | 23 | 20 | 3 | 3 |
-| 🇺🇸 USA | 219 | 194 | 25 | 22 |
+| 🇺🇸 USA | 224 | 199 | 25 | 23 |
 | 🇺🇦 Ukraine | 2 | 2 | 0 | 1 |
 
 </details>
@@ -82,9 +82,9 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 |---|---:|
 | Tzulo | 127 |
 | DataPacket | 125 |
-| M247 | 100 |
+| M247 | 102 |
 | 31173 | 70 |
-| xtom | 44 |
+| xtom | 47 |
 | HostRoyale | 42 |
 | hostuniversal | 20 |
 | Blix | 12 |
@@ -102,6 +102,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | Detected (UTC) | Changes |
 |---|---|
+| [2026-12-07 13:40 UTC](changes/2026-12.md#2026-12-07-1340-utc) | 5 added, 5 went online, 1 location/provider changes |
 | [2026-12-05 12:07 UTC](changes/2026-12.md#2026-12-05-1207-utc) | 3 removed, 4 attribute changes, 1 location/provider changes |
 | [2026-12-04 04:27 UTC](changes/2026-12.md#2026-12-04-0427-utc) | 3 added, 2 attribute changes, 1 location/provider changes |
 | [2026-12-03 02:31 UTC](changes/2026-12.md#2026-12-03-0231-utc) | 2 added, 5 removed, 1 went offline, 2 went online, 3 attribute changes |
@@ -111,7 +112,6 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | [2026-11-19 11:48 UTC](changes/2026-11.md#2026-11-19-1148-utc) | 3 added |
 | [2026-11-18 11:50 UTC](changes/2026-11.md#2026-11-18-1150-utc) | 3 added, 2 removed, 1 went offline |
 | [2026-11-17 11:59 UTC](changes/2026-11.md#2026-11-17-1159-utc) | 2 removed |
-| [2026-11-16 11:33 UTC](changes/2026-11.md#2026-11-16-1133-utc) | 8 message changes |
 
 Full history: [2026-12](changes/2026-12.md), [2026-11](changes/2026-11.md), [2026-10](changes/2026-10.md)
 
